@@ -1,0 +1,12 @@
+/* style.css */
+
+/* Example: override body background */
+body {
+  background-color: #fdf2f8; /* Tailwind's pink-50 */
+  color: #111827; /* Tailwind's gray-900 */
+}
+
+/* Customize search input icon alignment */
+.fa-search {
+  top: 0.75rem; /* keeps it vertically centered */
+}
